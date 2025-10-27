@@ -1,0 +1,13 @@
+[
+  { "id": 1, "name": "Auriculares","img": "imagen_01"},
+  { "id": 2, "name": "Auriculares","img":"imagen_02"},
+  { "id": 3, "name": "Auriculares", "img": "imagen_03"},
+  { "id": 4, "name": "Mouse", "img": "imagen_04"},
+  { "id": 5, "name": "Mouse", "img": "imagen_05"},
+  { "id": 6, "name": "Mouse", "img": "imagen_06"},
+  { "id": 7, "name": "Teclado", "img": "imagen_07"},
+  { "id": 8, "name": "Teclado", "img": "imagen_08"},
+  { "id": 9, "name": "Teclado", "img": "imagen_09"},
+  { "id": 10, "name": "Teclado", "img": "imagen_10"},
+  { "id": 11, "name": "Teclado", "img": "imagen_11"}
+]
